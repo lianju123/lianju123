@@ -49,7 +49,7 @@
 <!-- REPOS:START -->
 | 仓库 | 内容 | 语言 | 最近更新 |
 | :--- | :--- | :--- | :--- |
-| 🔒 `claude-studio` | — | JavaScript | 2026-11-20 |
+| 🔒 `claude-studio` | — | JavaScript | 2026-11-28 |
 | 🔒 `ControlNode` | — | Python | 2026-11-20 |
 | 🔒 `wms-robot-scheduler` | WMS(富勒)与机器人之间的中间调度服务：接收任务推送①，转发扫码②/拍灯③/完成④；含任务状态机、并发防护、崩溃自愈与全链路调用留痕 | Python | 2026-11-17 |
 | 🔒 `plc` | 拆码垛系统工控机侧 Modbus TCP 通信服务(PLC 协议从站) | Python | 2026-11-16 |
